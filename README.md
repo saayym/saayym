@@ -37,7 +37,7 @@ Développeur fullstack orienté front, je construis des applications web et mobi
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/parcours-dark.png">
-  <img src="assets/parcours-light.png" alt="Parcours de Samy Hammouche : SUPINFO dès 2021, stage chez ADVCOM en 2022, alternance chez Dreamservices et mission freelance pour Stagey en 2023, alternance chez Digital Prisma Players en 2024, puis formateur à SUPINFO et développeur fullstack chez Digital Prisma Players en 2026" width="800">
+  <img src="assets/parcours-light.png" alt="Parcours de Samy Hammouche : SUPINFO dès 2021, stage chez ADVCOM en 2022, alternance chez Dreamservices et mission freelance pour Stagey en 2023, alternance chez Digital Prisma Players en 2024, puis formateur à SUPINFO et développeur fullstack chez Digital Prisma Players en 2026" width="100%">
 </picture>
 
 ## Stack
